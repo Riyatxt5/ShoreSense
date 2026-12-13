@@ -1,5 +1,9 @@
 # 🌊 ShoreSense – Marine Stranding & Bycatch Triage System
 
+## Disclaimer
+
+This project is developed for educational and research purposes only. The AI-generated predictions and conservation guidance are not a substitute for professional wildlife rescue advice.
+
 ## 1. Project Overview
 
 ShoreSense is an AI-powered marine conservation support system designed to assist in identifying marine species, analysing stranding and bycatch incident reports, and retrieving relevant conservation guidance.
